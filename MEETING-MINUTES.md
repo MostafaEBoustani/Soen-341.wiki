@@ -6,3 +6,8 @@ Main purpose was having lightweight discussion on potential language and framewo
 Potential additional features could be all users having a "dankness rating" for their memes, which represents how much a user's followers enjoy their posted content. 
 
 Main meeting will be this afternoon around 4:45pm.
+
+### Meeting 2 - January 24th, 2020 @ 4:45pm
+Main purpose of this meeting was to further discuss and refine what technologies we want to use. Ultimately, we chose to use the React library for our front-end, and likely Flask for our back-end framework. For our database, we're strongly considering using either MongoDB or Firebase. We decided further research is needed on our back-end framework and database.
+
+Finally, we decided our main goal right now is to research agile development using scrum methodology, and decide how we will divide work among us so that we can start working as soon as possible.
