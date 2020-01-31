@@ -1,17 +1,17 @@
 Welcome to the SOEN341 wiki!
 
-### Meeting 1 - January 24th, 2020 @ 1:30pm
+### Meeting 1 - January 24th, 2020 @ 1:30pm 90 minutes
 Main purpose was having lightweight discussion on potential language and frameworks for the project. Also figuring out what some unique features could be. 
 
 Potential additional features could be all users having a "dankness rating" for their memes, which represents how much a user's followers enjoy their posted content. 
 
 Main meeting will be this afternoon around 4:45pm.
 
-### Meeting 2 - January 24th, 2020 @ 4:45pm
+### Meeting 2 - January 24th, 2020 @ 4:45pm 50 minutes
 Main purpose of this meeting was to further discuss and refine what technologies we want to use. Ultimately, we chose to use the React library for our front-end, and likely Flask for our back-end framework. For our database, we're strongly considering using either MongoDB or Firebase. We decided further research is needed on our back-end framework and database.
 
 Finally, we decided our main goal right now is to research agile development using scrum methodology, and decide how we will divide work among us so that we can start working as soon as possible.
 
-### Discussion - January 30th, 2020 @ 7:00pm
+### Meeting 3 - January 30th, 2020 @ 7:00pm 60 minutes
 
-All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday
+All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation on a discord call. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday. We started got our product backlog and our sprint backlog in order.
