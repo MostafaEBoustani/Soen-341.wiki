@@ -13,7 +13,7 @@ Main purpose of this meeting was to further discuss and refine what technologies
 Finally, we decided our main goal right now is to research agile development using scrum methodology, and decide how we will divide work among us so that we can start working as soon as possible.
 
 ### Meeting 3 - January 28th, 2020 @ 6:00pm 30 minutes
-All team members were actively discussing which day would be optimal to meet every week at a given time via discord or in person.
+All team members were actively discussing which day would be optimal to meet every week at a given time via discord or in person. We concluded that in person friday before the lecture would be best and that one discord call a week at any given point would serve well also. We also created a discord channel and a facebook messenger group in order to communicate.
 
 
 ### Meeting 4 - January 30th, 2020 @ 7:00pm 60 minutes
