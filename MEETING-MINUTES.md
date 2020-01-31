@@ -14,4 +14,4 @@ Finally, we decided our main goal right now is to research agile development usi
 
 ### Meeting 3 - January 30th, 2020 @ 7:00pm 60 minutes
 
-All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation on a discord call. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday. We started got our product backlog and our sprint backlog in order.
+All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation on a discord call. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday. We got our product backlog and our sprint 1 backlog in order.
