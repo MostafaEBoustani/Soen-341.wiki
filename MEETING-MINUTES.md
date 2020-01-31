@@ -12,6 +12,9 @@ Main purpose of this meeting was to further discuss and refine what technologies
 
 Finally, we decided our main goal right now is to research agile development using scrum methodology, and decide how we will divide work among us so that we can start working as soon as possible.
 
-### Meeting 3 - January 30th, 2020 @ 7:00pm 60 minutes
+### Meeting 3 - January 28th, 2020 @ 6:00pm 30 minutes
+All team members were actively discussing which day would be optimal to meet every week at a given time via discord or in person.
 
+
+### Meeting 4 - January 30th, 2020 @ 7:00pm 60 minutes
 All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation on a discord call. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday. We got our product backlog and our sprint 1 backlog in order.
