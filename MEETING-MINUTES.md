@@ -18,3 +18,6 @@ All team members were actively discussing which day would be optimal to meet eve
 
 ### Meeting 4 - January 30th, 2020 @ 7:00pm 60 minutes
 All team members were actively discussing what steps need to be taken in order to do well in the first SPRINT evaluation on a discord call. We concluded that there was nothing that we needed to submit, simply to have our repository set up to the "Grading for Sprint1 (in detail)" standards and to show up on time to our TA meeting on friday. We got our product backlog and our sprint 1 backlog in order.
+
+### Meeting 5 - February 9th, 2020 @ 4:00pm 60 minutes
+Team members met online to ensure everyone has proper access and connection to the cloud database (MongoDB Atlas) that is being used. Current progress was discussed so that everyone can be on the same page in terms of the current stage of development. React is being used on the front-end, and express + mongodb is being used on the back-end. We intend to split up tasks for giving users the ability to login, have user sessions take place, have a home page, and have a person profile page with the ability to post photos. 
