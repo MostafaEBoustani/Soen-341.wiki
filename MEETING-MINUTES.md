@@ -21,3 +21,10 @@ All team members were actively discussing what steps need to be taken in order t
 
 ### Meeting 5 - February 9th, 2020 @ 4:00pm 60 minutes
 Team members met online to ensure everyone has proper access and connection to the cloud database (MongoDB Atlas) that is being used. Current progress was discussed so that everyone can be on the same page in terms of the current stage of development. React is being used on the front-end, and express + mongodb is being used on the back-end. We intend to split up tasks for giving users the ability to login, have user sessions take place, have a home page, and have a person profile page with the ability to post photos. 
+
+### Meeting 6 - February 10th, 2020 @ 8pm 90 minutes
+This meeting was led by Greg. Team members met online to and were walked through how to launch the react client, express and mongoDB servers. The goal of this meeting was to all get on the same page and to really start the development of our project. This was very effective.
+
+### Meeting 7- February 11th, 2020 @ 8pm 90 minutes
+This meeting was a follow-up meeting to the night prior in order to clear up any last minute questions about how react express and MongoDB all worked together
+
