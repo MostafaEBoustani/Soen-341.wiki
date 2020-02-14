@@ -28,3 +28,5 @@ This meeting was led by Greg. Team members met online to and were walked through
 ### Meeting 7- February 11th, 2020 @ 8pm 90 minutes
 This meeting was a follow-up meeting to the night prior in order to clear up any last minute questions about how react express and MongoDB all worked together
 
+### Meeting 8 - February 14th, 2020 @ 8:00pm 120 minutes
+This meeting was for trying to code and meet deadlines last-minute. We all discussed which tasks we would try to tackle, as well as discussing pull requests/commits.
