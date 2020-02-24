@@ -30,3 +30,6 @@ This meeting was a follow-up meeting to the night prior in order to clear up any
 
 ### Meeting 8 - February 14th, 2020 @ 8:00pm 120 minutes
 This meeting was for trying to code and meet deadlines last-minute. We all discussed which tasks we would try to tackle, as well as discussing pull requests/commits.
+
+### Meeting 9 - February 23rd, 2020 @ 12:00pm 5 hours
+This meeting aimed to analyze all the issues that must be completed by the end of sprint 3 and then split those issues into tasks. The aim was to be specific in what has to be done so that there is no confusion or conflicting work when everyone begins working on their parts. After dividing these issues into tasks, contributors chose which issues they would be tackling.
