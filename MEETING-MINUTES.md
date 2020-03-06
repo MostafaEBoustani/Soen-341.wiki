@@ -33,3 +33,27 @@ This meeting was for trying to code and meet deadlines last-minute. We all discu
 
 ### Meeting 9 - February 23rd, 2020 @ 12:00pm 5 hours
 This meeting aimed to analyze all the issues that must be completed by the end of sprint 3 and then split those issues into tasks. The aim was to be specific in what has to be done so that there is no confusion or conflicting work when everyone begins working on their parts. After dividing these issues into tasks, contributors chose which issues they would be tackling.
+
+### Meeting 10 - February 25th, 2020 @ 3:00pm  30 minutes
+This meeting was to give specific roles on which.
+
+- Greg will work on getting Travis CI to work.
+- Logan and Michael Shuhaibar will work on the profile page
+- Michael Lesko, Brandon and Mostafa will work on the news feed
+
+### Meeting 11 - February 27th, 2020 @ 2:00pm  45 minutes
+This meeting was to have an another update on each other to see how much work was done during the past few days.
+
+- Greg managed to get TravisCI working and will start on working following other users.
+- Michael Shuhaibar has worked a little on the profile page
+- Logan has started working on the uploading the picture
+- Michael Lesko has kept working on the news feed
+- Brandon and Mostafa hasn't done any work since the last meeting.
+
+### Meeting 12 - March 3rd, 2020 @ 7:00 2 hours
+This meeting aimed on gathering everything that is done and that is left to do before the end of the sprint. 
+
+- Greg is almost done on working on following users. He had to 
+- Logan is almost done working on uploading picture onto the MongoDB.
+- Michael Lesko is almost done on the newsfeed.
+- Michael Shuhaibar, Brandon and Mostafa have been assigned to work on the wiki.
