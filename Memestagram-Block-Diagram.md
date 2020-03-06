@@ -1,1 +1,3 @@
-[Memestagram Block Diagram](https://www.lucidchart.com/documents/view/294ccc7c-cad6-42ff-8167-2afd4017150d/0_0)
+[Memestagram Block Diagram] https://drive.google.com/open?id=1_GJecVEnXJCMf1_JNn-2xzpB2bphZKBe
+
+
