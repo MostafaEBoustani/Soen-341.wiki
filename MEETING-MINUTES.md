@@ -53,7 +53,7 @@ This meeting was to have an another update on each other to see how much work wa
 ### Meeting 12 - March 3rd, 2020 @ 7:00 2 hours
 This meeting aimed on gathering everything that is done and that is left to do before the end of the sprint. 
 
-- Greg is almost done on working on following users. He had to 
+- Greg is almost done on working on following users.
 - Logan is almost done working on uploading picture onto the MongoDB.
 - Michael Lesko is almost done on the newsfeed.
 - Michael Shuhaibar, Brandon and Mostafa have been assigned to work on the wiki.
