@@ -62,5 +62,48 @@ This meeting aimed on gathering everything that is done and that is left to do b
 
 General discussion on Logan's progress on the uploaded pictures view issue and when it will be done, followed by individual work on a discord call so that questions can be asked from time to time.
 
-#Meeting 14 - March 10th, 2020 @ 7:00 2hrs
+### Meeting 14 - March 10th, 2020 @ 7:00 2hrs
+
+-Greg went into depth discussing the changes that need to be made with travis since passes were consistently failing. We then discussed generally about the project
+-Logan informed some progress would be pushed soon for displaying an image to the profile page
+
+### Meeting 15 - March 18th, 2020 @ 7:00 2hrs
+
+-Michael and Logan discussed their unfortunate conflict which was that they had both been working on the same part and that there was a miscommunication. It was then decided that Logan would continue with the work that he had to done since he had made more progress and some of his changes were already committed to the master repository.
+
+-Michael S. (cottonswab) talked about updating some issues to become more specific and well structured.
+
+### Meeting 15 - March 23rd, 2020 @12pm 1hr
+
+Brief discussion of what the next steps are due to the shutdown of in person lectures at concordia. It was concluded business as usual until advised otherwise.
+
+###Meeting 16- March 29th 2020 @12pm 3hrs
+
+-Logan FINALLY managed to display pictures that were uploaded to mongoDB on the profile page. This was the beginning of the end.
+
+### Meeting 17 - March 30th, 2020 @12pm, 2hrs
+
+-Greg made many additions to the profile page - a complete overhaul- and used the display picture feature for one picture to display ALL pictures on the profile page for one specified user
+
+### Meeting 18 - March 31st, 2020 @8pm, 5hrs
+
+Brandon, Greg, Michael, Michael S. and Logan hard at work, trying to close up features and get presentation ready with our finished product.
+
+-Greg implemented a search button for looking for other profiles
+
+### Meeting 19 - April 1st, 2020 @8pm, 5hrs
+
+Discord call where Greg (since he is very experienced) helped out just about everyone with their coding problems.
+
+### Meeting 20 - April 2nd, 2020 @8pm, 5hrs
+
+-Discussing when we should expect final commits from Logan, Michael S.
+-Michael S. wrapped up the news feed.
+-Logan wrapped up the image delete button on the profile page
+
+### Meeting 21 - April 3rd, 2020 @8pm, 5hrs
+
+-Discussing how we will present the project
+-Greg presented the demo while we all talked how to keep the video short and concise
+-Michael presented the project with the recorded demo.
 
