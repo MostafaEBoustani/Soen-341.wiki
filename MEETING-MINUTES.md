@@ -77,7 +77,7 @@ General discussion on Logan's progress on the uploaded pictures view issue and w
 
 Brief discussion of what the next steps are due to the shutdown of in person lectures at concordia. It was concluded business as usual until advised otherwise.
 
-###Meeting 16- March 29th 2020 @12pm 3hrs
+### Meeting 16- March 29th 2020 @12pm 3hrs
 
 -Logan FINALLY managed to display pictures that were uploaded to mongoDB on the profile page. This was the beginning of the end.
 
