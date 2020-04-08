@@ -57,3 +57,10 @@ This meeting aimed on gathering everything that is done and that is left to do b
 - Logan is almost done working on uploading picture onto the MongoDB.
 - Michael Lesko is almost done on the newsfeed.
 - Michael Shuhaibar, Brandon and Mostafa have been assigned to work on the wiki.
+
+### Meeting 13 - March 5th, 2020 @ 7:00 2.5hrs
+
+General discussion on Logan's progress on the uploaded pictures view issue and when it will be done, followed by individual work on a discord call so that questions can be asked from time to time.
+
+#Meeting 14 - March 10th, 2020 @ 7:00 2hrs
+
