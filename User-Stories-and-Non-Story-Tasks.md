@@ -1,3 +1,4 @@
+Velocity and List of User Stories and Non-Story Tasks 
 Iteration/Sprint 1
 Duration: 14 days
 Total Story Points: 14 story points
